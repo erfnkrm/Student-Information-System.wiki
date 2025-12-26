@@ -1,7 +1,7 @@
 # Week 2 Activity Report (19/12/2025 - 26/12/2025)
 
 ## Summary
-[cite_start]This week focused on "Docker Container Creation". We successfully set up the PostgreSQL container, created the Dockerfile for the C++ application, and established the build system using CMake.
+This week focused on "Docker Container Creation". We successfully set up the PostgreSQL container, created the Dockerfile for the C++ application, and established the build system using CMake.
 
 ## Individual Contributions
 
