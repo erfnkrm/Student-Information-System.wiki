@@ -5,8 +5,8 @@ This project is a distributed Student Information System developed for the Syste
 
 ## Team Members
 * **Project Manager:** Erfan Karimi (@erfnkrm)
-* **DevOps Engineer:** Rasa Darabi Purshiraz (@RasaDarabi-stu)
-* **C++ Developer:** Sevin Tayfehaliverdi (@Sevin-Tayfehaliverdi)
+* **DevOps Engineer:** Sevin Tayfehaliverdi (@Sevin-Tayfehaliverdi)
+* **C++ Developer:** Rasa Darabi Purshiraz (@RasaDarabi-stu)
 
 ## Documentation
 * [Manual](https://github.com/erfnkrm/cpp-finalproject-ERS/blob/main/docs/MANUAL.md)
