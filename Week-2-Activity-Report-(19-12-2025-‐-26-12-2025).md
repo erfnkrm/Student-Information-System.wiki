@@ -18,9 +18,9 @@ Orchestration: He set up the docker-compose.yml file so that both the App and Da
 
 Docker Hub: He successfully pushed our initial images to Docker Hub:
 
-Postgres: [Sevin-Username]/sis-project-postgres
+Postgres: [Sevin]/sis-project-postgres
 
-App: [Sevin-Username]/sis-project-app
+App: [Sevin]/sis-project-app
 
 Student 3: Rasa Darabi Purshiraz (C++ Developer)
 Build Setup: Rasa created the CMakeLists.txt file and configured it to link with the libpqxx library.
